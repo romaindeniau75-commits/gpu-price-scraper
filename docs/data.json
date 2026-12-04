@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-03T05:07:26.300648+00:00",
+  "generated_at": "2026-12-04T06:00:09.296421+00:00",
   "hero": {
     "gpu_count": 20,
     "provider_count": 11,
-    "day_count": 200,
-    "total_rows": 51163,
+    "day_count": 201,
+    "total_rows": 51400,
     "median_spot_discount": 36.9,
-    "latest_date": "2026-12-03"
+    "latest_date": "2026-12-04"
   },
   "movers": {
     "insufficient": false,
     "movers": [
       {
-        "gpu_model": "H200 SXM",
-        "now_price": 6.237,
-        "old_price": 4.6479,
-        "pct_change": 34.2
-      },
-      {
         "gpu_model": "RTX 6000 Ada",
-        "now_price": 1.1025,
-        "old_price": 0.8227,
-        "pct_change": 34.0
+        "now_price": 1.111,
+        "old_price": 0.8239,
+        "pct_change": 34.9
       },
       {
-        "gpu_model": "RTX 5090",
-        "now_price": 1.39,
-        "old_price": 1.0549,
-        "pct_change": 31.8
+        "gpu_model": "H200 SXM",
+        "now_price": 6.273,
+        "old_price": 4.655,
+        "pct_change": 34.8
       },
       {
         "gpu_model": "RTX 4090",
         "now_price": 0.89,
-        "old_price": 0.6759,
-        "pct_change": 31.7
+        "old_price": 0.6768,
+        "pct_change": 31.5
       },
       {
-        "gpu_model": "B300",
-        "now_price": 12.9333,
-        "old_price": 10.0595,
-        "pct_change": 28.6
+        "gpu_model": "RTX 5090",
+        "now_price": 1.39,
+        "old_price": 1.0567,
+        "pct_change": 31.5
+      },
+      {
+        "gpu_model": "PRO 6000 MIG 48GB",
+        "now_price": 1.39,
+        "old_price": 1.1088,
+        "pct_change": 25.4
       }
     ]
   },
@@ -2673,6 +2673,19 @@
       "hyper_n": 3,
       "hyper_spread_pct": 59.4,
       "spot_price": 2.754,
+      "spot_provider": "DataCrunch",
+      "spot_n": 1
+    },
+    {
+      "date": "2026-12-04",
+      "neo_median": 2.79,
+      "neo_p25": 2.42,
+      "neo_p75": 3.04,
+      "neo_n": 5,
+      "hyper_median": 6.88,
+      "hyper_n": 3,
+      "hyper_spread_pct": 59.4,
+      "spot_price": 2.782,
       "spot_provider": "DataCrunch",
       "spot_n": 1
     }
