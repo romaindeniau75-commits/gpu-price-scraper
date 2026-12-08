@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T17:07:21.696893+00:00",
+  "generated_at": "2026-12-08T16:48:11.362608+00:00",
   "hero": {
     "gpu_count": 20,
     "provider_count": 11,
-    "day_count": 204,
-    "total_rows": 52114,
+    "day_count": 205,
+    "total_rows": 52350,
     "median_spot_discount": 36.9,
-    "latest_date": "2026-12-07"
+    "latest_date": "2026-12-08"
   },
   "movers": {
     "insufficient": false,
@@ -14,32 +14,32 @@
       {
         "gpu_model": "H200 SXM",
         "now_price": 6.346,
-        "old_price": 4.6766,
-        "pct_change": 35.7
+        "old_price": 4.6843,
+        "pct_change": 35.5
       },
       {
         "gpu_model": "RTX 6000 Ada",
         "now_price": 1.111,
-        "old_price": 0.8275,
-        "pct_change": 34.3
+        "old_price": 0.8289,
+        "pct_change": 34.0
       },
       {
         "gpu_model": "RTX 4090",
         "now_price": 0.89,
-        "old_price": 0.6794,
-        "pct_change": 31.0
+        "old_price": 0.6803,
+        "pct_change": 30.8
       },
       {
         "gpu_model": "RTX 5090",
         "now_price": 1.39,
-        "old_price": 1.0617,
-        "pct_change": 30.9
+        "old_price": 1.0634,
+        "pct_change": 30.7
       },
       {
         "gpu_model": "B300",
         "now_price": 12.7133,
-        "old_price": 10.1133,
-        "pct_change": 25.7
+        "old_price": 10.1272,
+        "pct_change": 25.5
       }
     ]
   },
@@ -63,10 +63,10 @@
       "spread_pct": 84.9
     },
     {
-      "gpu_model": "RTX 5090",
-      "od_price": 1.39,
-      "sp_price": 0.2129,
-      "spread_pct": 84.7
+      "gpu_model": "RTX PRO 4000",
+      "od_price": 0.57,
+      "sp_price": 0.1348,
+      "spread_pct": 76.4
     },
     {
       "gpu_model": "A10G",
@@ -2717,6 +2717,19 @@
     },
     {
       "date": "2026-12-07",
+      "neo_median": 2.79,
+      "neo_p25": 2.42,
+      "neo_p75": 3.04,
+      "neo_n": 5,
+      "hyper_median": 6.88,
+      "hyper_n": 3,
+      "hyper_spread_pct": 59.4,
+      "spot_price": 2.81,
+      "spot_provider": "DataCrunch",
+      "spot_n": 1
+    },
+    {
+      "date": "2026-12-08",
       "neo_median": 2.79,
       "neo_p25": 2.42,
       "neo_p75": 3.04,
