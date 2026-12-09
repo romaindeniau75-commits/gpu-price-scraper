@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T16:48:11.362608+00:00",
+  "generated_at": "2026-12-09T19:01:27.979831+00:00",
   "hero": {
     "gpu_count": 20,
     "provider_count": 11,
-    "day_count": 205,
-    "total_rows": 52350,
+    "day_count": 206,
+    "total_rows": 52585,
     "median_spot_discount": 36.9,
-    "latest_date": "2026-12-08"
+    "latest_date": "2026-12-09"
   },
   "movers": {
     "insufficient": false,
@@ -63,16 +63,16 @@
       "spread_pct": 84.9
     },
     {
-      "gpu_model": "RTX PRO 4000",
-      "od_price": 0.57,
-      "sp_price": 0.1348,
-      "spread_pct": 76.4
-    },
-    {
       "gpu_model": "A10G",
       "od_price": 1.006,
       "sp_price": 0.241,
       "spread_pct": 76.0
+    },
+    {
+      "gpu_model": "T4",
+      "od_price": 0.35,
+      "sp_price": 0.0894,
+      "spread_pct": 74.5
     }
   ],
   "flagship_trend": [
@@ -2730,6 +2730,19 @@
     },
     {
       "date": "2026-12-08",
+      "neo_median": 2.79,
+      "neo_p25": 2.42,
+      "neo_p75": 3.04,
+      "neo_n": 5,
+      "hyper_median": 6.88,
+      "hyper_n": 3,
+      "hyper_spread_pct": 59.4,
+      "spot_price": 2.81,
+      "spot_provider": "DataCrunch",
+      "spot_n": 1
+    },
+    {
+      "date": "2026-12-09",
       "neo_median": 2.79,
       "neo_p25": 2.42,
       "neo_p75": 3.04,
