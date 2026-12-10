@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T19:01:27.979831+00:00",
+  "generated_at": "2026-12-10T20:57:07.524798+00:00",
   "hero": {
     "gpu_count": 20,
     "provider_count": 11,
-    "day_count": 206,
-    "total_rows": 52585,
+    "day_count": 207,
+    "total_rows": 52821,
     "median_spot_discount": 36.9,
-    "latest_date": "2026-12-09"
+    "latest_date": "2026-12-10"
   },
   "movers": {
     "insufficient": false,
@@ -14,32 +14,32 @@
       {
         "gpu_model": "H200 SXM",
         "now_price": 6.346,
-        "old_price": 4.6843,
-        "pct_change": 35.5
+        "old_price": 4.692,
+        "pct_change": 35.3
       },
       {
         "gpu_model": "RTX 6000 Ada",
         "now_price": 1.111,
-        "old_price": 0.8289,
-        "pct_change": 34.0
+        "old_price": 0.8302,
+        "pct_change": 33.8
       },
       {
         "gpu_model": "RTX 4090",
         "now_price": 0.89,
-        "old_price": 0.6803,
-        "pct_change": 30.8
+        "old_price": 0.6811,
+        "pct_change": 30.7
       },
       {
         "gpu_model": "RTX 5090",
         "now_price": 1.39,
-        "old_price": 1.0634,
-        "pct_change": 30.7
+        "old_price": 1.065,
+        "pct_change": 30.5
       },
       {
         "gpu_model": "B300",
         "now_price": 12.7133,
-        "old_price": 10.1272,
-        "pct_change": 25.5
+        "old_price": 10.1413,
+        "pct_change": 25.4
       }
     ]
   },
@@ -2743,6 +2743,19 @@
     },
     {
       "date": "2026-12-09",
+      "neo_median": 2.79,
+      "neo_p25": 2.42,
+      "neo_p75": 3.04,
+      "neo_n": 5,
+      "hyper_median": 6.88,
+      "hyper_n": 3,
+      "hyper_spread_pct": 59.4,
+      "spot_price": 2.81,
+      "spot_provider": "DataCrunch",
+      "spot_n": 1
+    },
+    {
+      "date": "2026-12-10",
       "neo_median": 2.79,
       "neo_p25": 2.42,
       "neo_p75": 3.04,
