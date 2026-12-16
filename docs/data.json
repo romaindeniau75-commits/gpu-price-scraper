@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T01:16:57.989385+00:00",
+  "generated_at": "2026-12-16T16:01:38.002159+00:00",
   "hero": {
     "gpu_count": 20,
     "provider_count": 11,
     "day_count": 212,
-    "total_rows": 54009,
+    "total_rows": 54011,
     "median_spot_discount": 36.9,
     "latest_date": "2026-12-16"
   },
