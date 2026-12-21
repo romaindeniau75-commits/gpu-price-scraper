@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T10:53:27.561562+00:00",
+  "generated_at": "2026-12-21T13:05:38.625321+00:00",
   "hero": {
     "gpu_count": 20,
     "provider_count": 11,
-    "day_count": 216,
-    "total_rows": 54959,
+    "day_count": 217,
+    "total_rows": 55198,
     "median_spot_discount": 36.9,
-    "latest_date": "2026-12-20"
+    "latest_date": "2026-12-21"
   },
   "movers": {
     "insufficient": false,
@@ -14,32 +14,32 @@
       {
         "gpu_model": "H200 SXM",
         "now_price": 6.346,
-        "old_price": 4.7706,
-        "pct_change": 33.0
+        "old_price": 4.7781,
+        "pct_change": 32.8
       },
       {
         "gpu_model": "RTX 6000 Ada",
         "now_price": 1.111,
-        "old_price": 0.8433,
-        "pct_change": 31.7
+        "old_price": 0.8445,
+        "pct_change": 31.6
       },
       {
         "gpu_model": "RTX 4090",
         "now_price": 0.89,
-        "old_price": 0.6893,
-        "pct_change": 29.1
+        "old_price": 0.6901,
+        "pct_change": 29.0
       },
       {
         "gpu_model": "RTX 5090",
         "now_price": 1.39,
-        "old_price": 1.0805,
-        "pct_change": 28.6
+        "old_price": 1.0819,
+        "pct_change": 28.5
       },
       {
         "gpu_model": "B300",
         "now_price": 12.7133,
-        "old_price": 10.2629,
-        "pct_change": 23.9
+        "old_price": 10.2745,
+        "pct_change": 23.7
       }
     ]
   },
@@ -59,8 +59,8 @@
     {
       "gpu_model": "RTX 3090",
       "od_price": 0.46,
-      "sp_price": 0.0669,
-      "spread_pct": 85.5
+      "sp_price": 0.0689,
+      "spread_pct": 85.0
     },
     {
       "gpu_model": "L4",
@@ -2873,6 +2873,19 @@
     },
     {
       "date": "2026-12-20",
+      "neo_median": 2.79,
+      "neo_p25": 2.42,
+      "neo_p75": 3.04,
+      "neo_n": 5,
+      "hyper_median": 6.88,
+      "hyper_n": 3,
+      "hyper_spread_pct": 59.4,
+      "spot_price": 2.81,
+      "spot_provider": "DataCrunch",
+      "spot_n": 1
+    },
+    {
+      "date": "2026-12-21",
       "neo_median": 2.79,
       "neo_p25": 2.42,
       "neo_p75": 3.04,
