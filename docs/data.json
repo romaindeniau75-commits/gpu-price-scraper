@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T12:45:40.080438+00:00",
+  "generated_at": "2026-12-23T12:23:20.969546+00:00",
   "hero": {
     "gpu_count": 19,
     "provider_count": 11,
-    "day_count": 218,
-    "total_rows": 55431,
+    "day_count": 219,
+    "total_rows": 55670,
     "median_spot_discount": 43.0,
-    "latest_date": "2026-12-22"
+    "latest_date": "2026-12-23"
   },
   "movers": {
     "insufficient": false,
@@ -14,32 +14,32 @@
       {
         "gpu_model": "H200 SXM",
         "now_price": 6.633,
-        "old_price": 4.7781,
-        "pct_change": 38.8
+        "old_price": 4.7855,
+        "pct_change": 38.6
       },
       {
         "gpu_model": "RTX 6000 Ada",
-        "now_price": 1.128,
-        "old_price": 0.8445,
-        "pct_change": 33.6
+        "now_price": 1.1325,
+        "old_price": 0.8457,
+        "pct_change": 33.9
       },
       {
         "gpu_model": "RTX 4090",
         "now_price": 0.89,
-        "old_price": 0.6901,
-        "pct_change": 29.0
+        "old_price": 0.6909,
+        "pct_change": 28.8
       },
       {
         "gpu_model": "RTX 5090",
         "now_price": 1.39,
-        "old_price": 1.0819,
-        "pct_change": 28.5
+        "old_price": 1.0834,
+        "pct_change": 28.3
       },
       {
         "gpu_model": "B300",
         "now_price": 13.1467,
-        "old_price": 10.2745,
-        "pct_change": 28.0
+        "old_price": 10.286,
+        "pct_change": 27.8
       }
     ]
   },
@@ -49,6 +49,12 @@
       "od_price": 7.824,
       "sp_price": 0.7824,
       "spread_pct": 90.0
+    },
+    {
+      "gpu_model": "A100 80GB",
+      "od_price": 2.09,
+      "sp_price": 0.2681,
+      "spread_pct": 87.2
     },
     {
       "gpu_model": "g6.2xlarge",
@@ -67,12 +73,6 @@
       "od_price": 0.69,
       "sp_price": 0.1039,
       "spread_pct": 84.9
-    },
-    {
-      "gpu_model": "A10G",
-      "od_price": 1.006,
-      "sp_price": 0.241,
-      "spread_pct": 76.0
     }
   ],
   "flagship_trend": [
@@ -2899,6 +2899,19 @@
     },
     {
       "date": "2026-12-22",
+      "neo_median": 2.79,
+      "neo_p25": 2.42,
+      "neo_p75": 3.04,
+      "neo_n": 5,
+      "hyper_median": 6.88,
+      "hyper_n": 3,
+      "hyper_spread_pct": 59.4,
+      "spot_price": 2.27,
+      "spot_provider": "DataCrunch",
+      "spot_n": 1
+    },
+    {
+      "date": "2026-12-23",
       "neo_median": 2.79,
       "neo_p25": 2.42,
       "neo_p75": 3.04,
